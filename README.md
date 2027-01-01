@@ -1,6 +1,6 @@
 # SecurityGHD
 <strong>Cybersecurity History and Groundhog Day</strong>
-<p>From my talk about Cybersecurity Groundhog Day where I cover security past, present, and future. (See PDF above)</p>
+<p>From my 2017 & 2024 talks about Cybersecurity Groundhog Day, where I cover cybersecurity's past, present, and future. (See PDFs above)</p>
 <ul>
   <li><i>History of AI</i>, https://sitn.hms.harvard.edu/flash/2017/history-artificial-intelligence/</li>
   <li>Cliff Stoll, <i>(Still) Stalking the Wily Hacker</i>, https://www.youtube.com/watch?v=1h7rLHNXio8</li>
